@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.SimpleCrudKtor" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/maroon</item>
+        <item name="colorSecondary">@color/maroon_light</item>
+        <item name="android:statusBarColor">@color/maroon_dark</item>
+    </style>
+
+    <style name="Theme.SimpleCrudKtor" parent="Base.Theme.SimpleCrudKtor" />
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="maroon_dark">#5D001E</color>
+    <color name="maroon">#800020</color>
+    <color name="maroon_light">#A63A50</color>
+    <color name="cream">#FDF6F0</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_dark">#2B2B2B</color>
+    <color name="hint_gray">#8A8A8A</color>
+    <color name="card_bg">#FFF8F5</color>
+</resources>
